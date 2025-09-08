@@ -117,3 +117,6 @@ Primary Key : {u_id}
 ![alt text](image-18.png)
 - Relationship cardinality is the rule that defines how many instances(row) of one entity can be associated with instances(row) of another entity in a database.
 ![alt text](image-19.png)
+## 42-10 Relationship cardinality and ER Diagrams
+![alt text](image-20.png)
+![alt text](image-21.png)
