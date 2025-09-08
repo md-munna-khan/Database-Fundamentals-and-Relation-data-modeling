@@ -105,3 +105,7 @@ Primary Key : {u_id}
 #### Simple  Key
 - Its Simply the reverse of the composite key the single fields that are singular among the alternate key
 ![alt text](image-13.png)
+
+## 42-8 Foreign keys Explained
+- A foreign key is an attribute in one table that refers to the primary key of another table, creating a relationship between the two tables.
+![alt text](image-14.png)
