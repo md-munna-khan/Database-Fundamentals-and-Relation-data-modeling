@@ -11,3 +11,8 @@ In this module, you’ll learn the foundations of databases and the relational m
 #### What is database
 A database is a structured collection of related data, organized for efficient storage, retrieval, and management. 
 #### What is data
+Data is a facts that can be recorded in form of any format.
+
+#### What is information
+Information is processed and organized data that provides meaningful context, insight or knowledge.
+![alt text](image.png)
