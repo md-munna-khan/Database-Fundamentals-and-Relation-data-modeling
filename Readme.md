@@ -109,3 +109,11 @@ Primary Key : {u_id}
 ## 42-8 Foreign keys Explained
 - A foreign key is an attribute in one table that refers to the primary key of another table, creating a relationship between the two tables.
 ![alt text](image-14.png)
+
+## 42-9 Database Design Process: Step-by-Step
+![alt text](image-15.png)
+![alt text](image-17.png)
+![alt text](image-16.png)
+![alt text](image-18.png)
+- Relationship cardinality is the rule that defines how many instances(row) of one entity can be associated with instances(row) of another entity in a database.
+![alt text](image-19.png)
