@@ -43,3 +43,10 @@ network model problem is complexity, Schema Defination, lack of standard
 - 4 document
 - 5 Key Value
  
+ # 42-4 The anatomy of a table or relation
+ - In relation model data is stored in table format and these tables are called relations which means real life/ imaginary entity.
+- Each row of the table are called ROWS/RECORDS/TUPLES
+Combination of the rows or all the rows combined are called cardinality
+- Each columns are called Column/Attribute. We can set fixed type to a column like email or dob these are called constraint/domain
+- All the Columns are called all together Degree/Collection of Columns
+ ![alt text](image-6.png)
