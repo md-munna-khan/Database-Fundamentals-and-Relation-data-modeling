@@ -25,3 +25,28 @@ Information is processed and organized data that provides meaningful context, in
 - Relational = Mysql,postgresql,sqlLite,sql server
 - Document = MongoDB,amazon dynamoDB
 - Key Value = redis
+# 42-3 Types of Database Models
+#### Database Model
+- 1 Hierarchical
+- the system parent and child system tree structure
+but problem is parent have save multiple child but every child save only one parent then came to network model
+![alt text](image-3.png)
+
+- 2 Network
+network model problem is complexity, Schema Defination, lack of standard
+![alt text](image-4.png)
+
+- 3 Relational
+- All The problem of network model and hierarchical Model were solved By relational model
+-  Data store in table format 
+![alt text](image-5.png)
+- 4 document
+- 5 Key Value
+ 
+ # 42-4 The anatomy of a table or relation
+ - In relation model data is stored in table format and these tables are called relations which means real life/ imaginary entity.
+- Each row of the table are called ROWS/RECORDS/TUPLES
+Combination of the rows or all the rows combined are called cardinality
+- Each columns are called Column/Attribute. We can set fixed type to a column like email or dob these are called constraint/domain
+- All the Columns are called all together Degree/Collection of Columns
+ ![alt text](image-6.png)
