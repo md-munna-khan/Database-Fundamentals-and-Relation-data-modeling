@@ -17,7 +17,7 @@ Data is a facts that can be recorded in form of any format.
 Information is processed and organized data that provides meaningful context, insight or knowledge.
 ![alt text](image.png)
 
-# 42-2 Why File Systems Fail
+## 42-2 Why File Systems Fail
 - storage data using file system
 ![alt text](image-1.png)
 ![alt text](image-2.png)
@@ -25,7 +25,7 @@ Information is processed and organized data that provides meaningful context, in
 - Relational = Mysql,postgresql,sqlLite,sql server
 - Document = MongoDB,amazon dynamoDB
 - Key Value = redis
-# 42-3 Types of Database Models
+## 42-3 Types of Database Models
 #### Database Model
 - 1 Hierarchical
 - the system parent and child system tree structure
@@ -43,10 +43,22 @@ network model problem is complexity, Schema Defination, lack of standard
 - 4 document
 - 5 Key Value
  
- # 42-4 The anatomy of a table or relation
+ ## 42-4 The anatomy of a table or relation
  - In relation model data is stored in table format and these tables are called relations which means real life/ imaginary entity.
 - Each row of the table are called ROWS/RECORDS/TUPLES
 Combination of the rows or all the rows combined are called cardinality
 - Each columns are called Column/Attribute. We can set fixed type to a column like email or dob these are called constraint/domain
 - All the Columns are called all together Degree/Collection of Columns
  ![alt text](image-6.png)
+
+## 42-5 Keys in Databases: Super key
+- A key ina relational database is a field or a combination of fields that uniquely Identifies a record in a table.
+ ![alt text](image-7.png)
+ - there different kind of key
+ - 1 Super key
+![alt text](image-8.png)
+- 2 Candidate Key
+- 3 Primary Key
+- 4 Alternate Key
+- 5 Composite Key
+- 6 Foreign Key
