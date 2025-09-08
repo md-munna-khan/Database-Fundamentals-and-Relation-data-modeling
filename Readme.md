@@ -16,3 +16,12 @@ Data is a facts that can be recorded in form of any format.
 #### What is information
 Information is processed and organized data that provides meaningful context, insight or knowledge.
 ![alt text](image.png)
+
+# 42-2 Why File Systems Fail
+- storage data using file system
+![alt text](image-1.png)
+![alt text](image-2.png)
+#### Popular database
+- Relational = Mysql,postgresql,sqlLite,sql server
+- Document = MongoDB,amazon dynamoDB
+- Key Value = redis
