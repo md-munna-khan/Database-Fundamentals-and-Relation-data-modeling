@@ -119,4 +119,5 @@ Primary Key : {u_id}
 ![alt text](image-19.png)
 ## 42-10 Relationship cardinality and ER Diagrams
 ![alt text](image-20.png)
+- ER diagram is a diagram that shows entities, their attributes, and the relationships between them.
 ![alt text](image-21.png)
