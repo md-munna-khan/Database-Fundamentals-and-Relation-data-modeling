@@ -85,3 +85,39 @@ name, email, gender, age}, {name, email}, {name, gender} {...}
 {name, gender} = {}, {name}, {gender}, {name, gender} // we find no super key if we break so candidate key 
 ```
 
+## 42-7 Primary, Alternate, Simple and composite keys
+- From the candidate key a user will choose the primary key and the chosen key is the primary key
+- From the candidate keys, one key is chosen as the primary key for the table. The primary key is a specific candidate key that is selected as the main identifier for the records in that table
+- Should be unique, not null and stable
+```bash
+Candidate Key: {u_id}, {email}, {name, gender}
+
+Primary Key : {u_id}
+```
+![alt text](image-10.png)
+#### Alternative Key
+- Candidate keys which were not chosen as primary key
+![alt text](image-11.png)
+#### Composite  Key
+- A composite key is a candidate key that consists of two or more attributes together to uniquely identify a record in a table.
+![alt text](image-12.png)
+
+#### Simple  Key
+- Its Simply the reverse of the composite key the single fields that are singular among the alternate key
+![alt text](image-13.png)
+
+## 42-8 Foreign keys Explained
+- A foreign key is an attribute in one table that refers to the primary key of another table, creating a relationship between the two tables.
+![alt text](image-14.png)
+
+## 42-9 Database Design Process: Step-by-Step
+![alt text](image-15.png)
+![alt text](image-17.png)
+![alt text](image-16.png)
+![alt text](image-18.png)
+- Relationship cardinality is the rule that defines how many instances(row) of one entity can be associated with instances(row) of another entity in a database.
+![alt text](image-19.png)
+## 42-10 Relationship cardinality and ER Diagrams
+![alt text](image-20.png)
+- ER diagram is a diagram that shows entities, their attributes, and the relationships between them.
+![alt text](image-21.png)
