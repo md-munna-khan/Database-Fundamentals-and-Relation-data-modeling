@@ -62,3 +62,26 @@ Combination of the rows or all the rows combined are called cardinality
 - 4 Alternate Key
 - 5 Composite Key
 - 6 Foreign Key
+
+## 42-6 Candidate Keys, Subsets & Proper Subsets Explained
+#### Candidate key
+- Super key whose proper subset is not a super key
+- Also called Minimal Super key (means if we break we   will not get any super key)
+- Potential Primary Key: From the candidate keys, one is chosen as the primary key
+![alt text](image-9.png)
+
+```bash
+### super key: {u_id}, {email}, {u_id, name}, {u_id, email}, {u_id,
+name, email, gender, age}, {name, email}, {name, gender} {...}
+
+{u_id} = {}, {u_id} // we find no super key if we break so candidate key 
+
+{email} = {}, {email} // we find no super key if we break so candidate key 
+
+{u_id, name} = {}, {u_id}, {name}, {u_id, name} // we found  {u_id} which is a super key if we break in subset and see the proper subset so its not a candidate key 
+
+{u_id, email} = {}, {u_id}, {emal}, {u_id, email} // we found  {u_id} and {emal} which are individually a super key if we break in subset and see the proper subset so its not a candidate key 
+
+{name, gender} = {}, {name}, {gender}, {name, gender} // we find no super key if we break so candidate key 
+```
+
